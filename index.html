@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Morbid Mortimer UG | Import & Export</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        <div id="cookie-banner" style="
+position: fixed;
+bottom: 0;
+left: 0;
+width: 100%;
+background: #111;
+color: #fff;
+padding: 15px;
+text-align: center;
+font-size: 14px;
+z-index: 9999;
+">
+Diese Website verwendet ausschließlich technisch notwendige Cookies.
+<a href="datenschutz.html" style="color:#1abc9c;">Mehr erfahren</a>
+<button onclick="acceptCookies()" style="
+margin-left:15px;
+padding:8px 16px;
+border:none;
+background:#1abc9c;
+color:white;
+border-radius:4px;
+cursor:pointer;">
+OK
+</button>
+</div>
+
+<script>
+function acceptCookies() {
+    document.getElementById('cookie-banner').style.display = 'none';
+    localStorage.setItem('cookiesAccepted', 'true');
+}
+
+if (localStorage.getItem('cookiesAccepted')) {
+    document.getElementById('cookie-banner').style.display = 'none';
+}
+</script>
+
+
+body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f4f6f8;
+            color: #333;
+        }
+        header {
+            background: #0b2c4d;
+            color: white;
+            padding: 70px 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 38px;
+        }
+        header p {
+            font-size: 18px;
+            margin-top: 12px;
+        }
+        section {
+            padding: 60px 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+        h2 {
+            color: #0b2c4d;
+            margin-bottom: 20px;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+        .box {
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1
+
